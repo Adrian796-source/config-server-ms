@@ -1,0 +1,49 @@
+# ===================================================================
+# GITIGNORE CENTRAL PARA TODO EL PROYECTO
+# ===================================================================
+
+# 1. IGNORAR ARCHIVOS DE CONFIGURACIÓN REALES
+# -------------------------------------------------------------------
+# Ignora los archivos .yml reales en config-data
+/config-data/*.yml
+
+# Ignora los application.properties reales en CUALQUIER microservicio
+**/src/main/resources/application.properties
+
+
+# 2. IGNORAR CARPETAS DE COMPILACIÓN Y LOGS
+# -------------------------------------------------------------------
+# Ignora TODAS las carpetas 'target' de Maven y 'build' de Gradle
+**/target/
+**/build/
+
+# Ignora los archivos de log
+*.log
+*.log.*
+
+
+# 3. IGNORAR ARCHIVOS Y CARPETAS DEL IDE
+# -------------------------------------------------------------------
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Visual Studio Code
+.vscode/
+
+# Eclipse / STS
+.settings/
+.classpath
+.project
+.apt_generated
+.factorypath
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
